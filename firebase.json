@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "chatbot-restaurante-dbac0"
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

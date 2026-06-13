@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+logs/
+.DS_Store
+openwa-gateway/
+qr-whatsapp.png
+.openwa.pid
+firebase-service-account.json
+*-firebase-adminsdk-*.json
